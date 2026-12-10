@@ -17,3 +17,9 @@ The classic Pong game build in C++ using the raylib library.
 
 
 ![Alt_text](./pong.gif)
+
+
+### What I learned from this project
+- Use of raylib library
+- Game Structure, i.e Game Loop and Definitions
+- Project Development using a Divide & Conquer strategy
