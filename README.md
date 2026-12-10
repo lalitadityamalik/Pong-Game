@@ -3,7 +3,7 @@
 The classic Pong game build in C++ using the raylib library.
 
 ### How to Play?
-**Step 1** - Download and move all the files in a separate directory.
+**Step 1** - ```git clone https://github.com/lalitadityamalik/Pong-Game.git```
 
 **Step 2** - Open Terminal(macOS/Linux) or CommandLine(Windows) and run the following command:
 
@@ -11,9 +11,9 @@ The classic Pong game build in C++ using the raylib library.
 
 #### Controls:
 
-    up-arrow                                                                        up
+    up-arrow                                                           ↑ – Paddle Move
 
-    down-arrow                                                                    down
+    down-arrow                                                         ↓ – Paddle Move
 
 
 ![Alt_text](./pong.gif)
