@@ -25,3 +25,6 @@ The classic Pong game build in C++ using the raylib library.
 - Project Development using a Divide & Conquer strategy
 - Collision Checks
 - building a simple Game AI paddle that follows the ball
+
+
+##### Note: First build downloads raylib library, might take a minute or two
