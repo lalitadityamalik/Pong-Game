@@ -1,11 +1,13 @@
 # Pong - Game
 
-The classic Pong game build in C++ using the raylib library.
+The classic Pong game built in C++ using the raylib library.
 
 ### How to Play?
 **Step 1** - ```git clone https://github.com/lalitadityamalik/Pong-Game.git```
 
-**Step 2** - Open Terminal(macOS/Linux) or CommandLine(Windows) and run the following command:
+**Step 2** - Open Terminal(macOS/Linux) or CommandLine(Windows) and run the following commands:
+
+```cd Pong-Game```
 
 ```cmake -S . -B build && cmake --build build && ./build/pong```
 
